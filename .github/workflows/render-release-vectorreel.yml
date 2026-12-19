@@ -31,6 +31,7 @@ jobs:
             libcairo2-dev \
             libpango1.0-dev \
             ffmpeg \
+            fonts-noto-core \
             texlive-latex-base \
             texlive-latex-extra \
             texlive-fonts-recommended
